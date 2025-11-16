@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corazon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="terminal-container">
+        <!-- Efectos de fondo -->
+        <div class="matrix-effect"></div>
+        <div class="floating-hearts"></div>
+        
+        <!-- Header -->
+        <header class="terminal-header">
+            <div class="terminal-title">
+                <span class="prompt">Para lo mas lindo de peru</span>
+                <span class="cursor-blink">♡</span>
+            </div>
+            <h1 class="main-title">Te quiero mucho<span class="cursor-blink">...</span></h1>
+            
+        </header>
+
+        <!-- Input Section -->
+        <div class="input-section" id="inputSection">
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="nombreInput" 
+                    placeholder="Pon tu nombre c:" 
+                    maxlength="20"
+                    class="terminal-input"
+                >
+                <button id="formarBtn" class="terminal-button">
+                    <span class="button-text">Presiona</span>
+                    <span class="cursor-blink">♡</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Heart Display Section -->
+        <div class="heart-section hidden" id="heartSection">
+            <!-- Loading message fijo en la parte superior -->
+            <div class="loading-text" id="loadingText">
+                <span class="prompt"><span class="cursor-blink">♡</span> Formando corazón... <span class="cursor-blink">♡</span></span>
+                
+            </div>
+            <br>
+            
+            <div class="heart-container" id="heartContainer">
+                <!-- El corazón aparecerá aquí -->
+            </div>
+
+            <div class="final-message hidden" id="finalMessage">
+
+                <img src="IMG/JOSSyYO.jpg" alt="" width="600" height="300">
+            
+                <br>
+                <span class="te-amo-text">Te quiero mucho</span><span class="lover-name"></span>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
